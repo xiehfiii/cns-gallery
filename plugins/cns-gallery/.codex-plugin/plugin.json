@@ -1,0 +1,16 @@
+{
+  "name": "cns-gallery",
+  "version": "1.0.1",
+  "description": "检索 CNS Paper Figure Gallery，结合文献图优化科研绘图与排版。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "cns gallery",
+    "shortDescription": "在当前对话查论文图并按参考重绘",
+    "longDescription": "通过公开图库检索主图、结果图及配色，阅读原图后在本机用 Python 或 R 润色真实科研数据图。",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "检索微生物组群落组成参考图，帮我重绘当前数据。",
+      "查找 Nature 的多样性分析图，提取配色与排版。"
+    ]
+  }
+}

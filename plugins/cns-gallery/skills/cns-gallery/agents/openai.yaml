@@ -1,0 +1,4 @@
+interface:
+  display_name: "cns gallery"
+  short_description: "按研究主题检索 CNS 图库，提取参考配色与版式，用真实数据重绘科研图"
+  default_prompt: "用 $cns-gallery 检索与当前课题匹配的论文图，参考配色与版式润色我的图。"
