@@ -18,7 +18,7 @@ codex plugin marketplace add .
 codex plugin add cns-gallery@wheat-research
 ```
 
-保留已注册的本地目录，方便后续更新。私有仓库需要当前 Git 账号有读取权限。
+保留已注册的本地目录，方便后续更新。仓库已公开，无需 GitHub 账号即可下载源码。
 
 显示名为 **cns gallery**。Codex 调用标识为 `$cns-gallery`。市场标识保留 `wheat-research`，兼容已有安装。
 
